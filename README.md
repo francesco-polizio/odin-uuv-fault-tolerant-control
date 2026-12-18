@@ -35,7 +35,6 @@ Dynamic matrices (`C_RB.m`, `C_A.m`, `D.m`, `G.m`), reference trajectories (`gen
 
 ![ODIN AUV Render](ODIN-render.png)
 
-*(Optional: add screenshots of your plots from `plotting.m` / `trajectory_plot.m` inside `figures/` and link them here with `![Trajectory Comparison](figures/trajectory_comparison.png)`)*
 
 ---
 
@@ -48,7 +47,7 @@ Dynamic matrices (`C_RB.m`, `C_A.m`, `D.m`, `G.m`), reference trajectories (`gen
   - Optimization Toolbox
 
 ### Steps
-1. Open MATLAB and set this repository folder as the Current Folder.
+1. Open MATLAB and set the "src and models" folder as the Current Folder.
 2. Run `ODIN_main.m` to load the vehicle parameters and initialize the workspace.
 3. Open one of the three `.slx` models and run the simulation.
 4. Run `plotting.m`, `trajectory_plot.m`, or `diff_traj_plotting.m` to inspect the results.
