@@ -31,7 +31,7 @@ Dynamic matrices (`C_RB.m`, `C_A.m`, `D.m`, `G.m`), reference trajectories (`gen
 
 ---
 
-## Visuals & Results
+## Visuals
 
 ![ODIN AUV Render](figures/ODIN-render.png)
 
